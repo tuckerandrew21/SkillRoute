@@ -2,3 +2,5 @@ package-as: SkillRoute
 
 ignore:
   - README.md
+  - scripts
+  - media

@@ -2,6 +2,7 @@
 ## Title: Skill Route
 ## Notes: The cheapest way to level a crafting profession, from live auction, vendor and disenchant prices. /skillroute
 ## Author: tubbycustard446
+## X-Curse-Project-ID: 1888778
 ## Version: 0.28.2
 ## Dependencies: TradeSkillMaster
 ## OptionalDeps: Syndicator, Auctionator
