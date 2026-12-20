@@ -1,0 +1,4 @@
+package-as: SkillRoute
+
+ignore:
+  - README.md

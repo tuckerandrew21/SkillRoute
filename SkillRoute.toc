@@ -1,0 +1,40 @@
+## Interface: 16001
+## Title: Skill Route
+## Notes: The cheapest way to level a crafting profession, from live auction, vendor and disenchant prices. /skillroute
+## Author: tubbycustard446
+## Version: 0.28.2
+## Dependencies: TradeSkillMaster
+## OptionalDeps: Syndicator, Auctionator
+## SavedVariables: SkillRouteDB
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## AddonCompartmentFunc: SkillRoute_OnCompartmentClick
+## X-Data-Sources: Game data tables (wago.tools); Warcraft Wiki, CC BY-SA 4.0; Disenchantry (MIT)
+
+Core\Rules.lua
+Core\Planner.lua
+Core\Ledger.lua
+Core\Plan.lua
+Core\Patterns.lua
+Data\Items.lua
+Data\Tailoring.lua
+Data\Enchanting.lua
+Data\Leatherworking.lua
+Data\Engineering.lua
+Data\Alchemy.lua
+Data\Disenchant.lua
+Game\Log.lua
+Game\Prices.lua
+Game\Depth.lua
+Game\Stock.lua
+Game\Enchanter.lua
+Game\Character.lua
+Game\Trainer.lua
+Game\Tally.lua
+Game\Run.lua
+Game\Spend.lua
+UI\Window.lua
+UI\Dock.lua
+UI\Settings.lua
+UI\SelfTest.lua
+UI\Button.lua
+UI\Vendor.lua
